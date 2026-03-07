@@ -1,14 +1,20 @@
 import { useState } from 'react';
-
+import { Link } from 'react-router-dom';
 import { navLinks } from '../constants/index.js';
 
 const NavItems = ({ onClick = () => {} }) => (
   <ul className="nav-ul">
     {navLinks.map((item) => (
       <li key={item.id} className="nav-li">
-        <a href={item.href} className="nav-li_a" onClick={onClick}>
-          {item.name}
-        </a>
+        {item.name === 'Blog' ? (
+          <Link to="/blog" className="nav-li_a" onClick={onClick}>
+            {item.name}
+          </Link>
+        ) : (
+          <a href={item.href} className="nav-li_a" onClick={onClick}>
+            {item.name}
+          </a>
+        )}
       </li>
     ))}
   </ul>
@@ -27,7 +33,8 @@ const Navbar = () => {
           <button
             onClick={toggleMenu}
             className="text-neutral-400 hover:text-white focus:outline-none sm:hidden flex"
-            aria-label="Toggle menu">
+            aria-label="Toggle menu"
+          >
             <img src={isOpen ? 'assets/close.svg' : 'assets/menu.svg'} alt="toggle" className="w-6 h-6" />
           </button>
 
