@@ -164,10 +164,10 @@ export const projects = [
 ];
 
 export const skills = [
-  'JavaScript',
-  'React',
-  'Python',
   'C++',
+  'C#', 
+  'JavaScript',
+  'Python',
   'TensorFlow',
   'PyTorch',
   'OpenCV',

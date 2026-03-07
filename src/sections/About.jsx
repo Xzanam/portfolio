@@ -16,8 +16,8 @@ const About = () => {
             computer graphics.
           </p>
           <p className="text-gray-400 text-xl leading-relaxed">
-            Currently, I work as an Associate Software Engineer at Verisk, where I continue to grow my skills in
-            enterprise software development while contributing to meaningful projects.
+        Currently, I work as an Associate Software Engineer at Verisk, where I continue to develop my skills
+         in enterprise software development with a growing focus on software architecture and the design of scalable, reliable systems.
           </p>
         </div>
 

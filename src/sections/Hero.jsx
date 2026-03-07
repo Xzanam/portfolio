@@ -12,7 +12,7 @@ const Hero = () => {
           />
         </div>
 
-        <div className="flex flex-col justify-center gap-4 text-left">
+        <div className="flex flex-col justify-center gap-4 text-center">
           <p className="hero_tag text-gray_gradient">
             <span className="hero_hi">Hi, I&apos;m </span>
             <br />
@@ -23,7 +23,7 @@ const Hero = () => {
             Computer Engineer | Software Developer
           </p>
 
-          <p className="text-gray-400 text-sm mt-2 max-w-md">
+          <p className="text-gray_gradient text-sm mt-2 max-w-md tracking-wide mx-auto">
             A passionate developer specializing in building innovative solutions with cutting-edge technologies.
             Currently focused on AI/ML and full-stack development.
           </p>
